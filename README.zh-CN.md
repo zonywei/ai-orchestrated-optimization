@@ -11,6 +11,8 @@
 
 > AI + 运筹优化：面向下一代决策自动化的开源框架。
 
+> **本仓定位**：通用框架的干净抽取版（领域无关、脱敏）。基于它的参考应用 / 产品正本是 [scheduler-project-oss](https://github.com/zonywei/scheduler-project-oss)（中小学排课）。同作者阅卷组：[k12-ai-grading](https://github.com/zonywei/k12-ai-grading)（现行版）与前代 [Yuejuan-marking-workflow-skill](https://github.com/zonywei/Yuejuan-marking-workflow-skill)。
+
 AI-Orchestrated Optimization 是一个全新的 AI + 运筹优化框架方向，目标是把大语言模型的语义理解、规则抽取、方案诊断能力，与运筹优化的可行性、最优性、约束推理能力结合起来。
 
 它不是一个垂直业务系统，也不是把私有求解器或行业规则库直接开源。这个仓库只发布通用、脱敏、可运行的框架骨架：智能体如何接收业务目标，如何把人类语言转换成规则、变量、约束、目标函数，如何在求解前做可追溯校验，如何把结果和不可行原因反馈给人。

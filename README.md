@@ -11,6 +11,8 @@
 
 > AI + Operations Research for the next generation of decision automation.
 
+> **Where this repo sits:** the clean, domain-independent framework extraction. The reference application / product built on it is [scheduler-project-oss](https://github.com/zonywei/scheduler-project-oss) (K12 school scheduling). Sibling grading projects by the same author: [k12-ai-grading](https://github.com/zonywei/k12-ai-grading) (current) and its predecessor [Yuejuan-marking-workflow-skill](https://github.com/zonywei/Yuejuan-marking-workflow-skill).
+
 Most organizations already have enough data to make better operational decisions. What they often lack is the translation layer between human policy and mathematical action: the messy rules, preferences, tradeoffs, and exceptions that live in meetings, spreadsheets, messages, and expert intuition.
 
 AI-Orchestrated Optimization is an open framework direction for that missing layer. It treats AI agents as the front end of operations research: agents clarify intent, turn business language into rule-first optimization artifacts, run transparent model plans, and hand diagnostics back to humans. The result is not just "AI suggestions"; it is auditable decision automation.
